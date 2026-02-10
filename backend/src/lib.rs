@@ -164,6 +164,12 @@ macro_rules! smul1 {
         ::ark_bls12_381::G1Affine::from($elem.mul($factor));
     }
 }
+#[macro_export]
+macro_rules! sdbl1 {
+    ($elem: expr) => {
+        ::ark_bls12_381::G1Affine::from($elem.mul(2));
+    }
+}
 
 #[macro_export]
 macro_rules! smul2 {
